@@ -1,6 +1,6 @@
 # CommonGround: Methodology
 
-Harsh Gupta · IIIT Bhopal (B.Tech ECE, 2027) · Tool: [[TOOL_URL]] · Code: https://github.com/harshgupta170704/commonground
+Harsh Gupta · IIIT Bhopal (B.Tech ECE, 2027) · Code and setup steps: https://github.com/harshgupta170704/commonground
 
 ## Approach
 

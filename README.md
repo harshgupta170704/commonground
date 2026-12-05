@@ -7,7 +7,7 @@ You upload a CV. CommonGround pulls out the facts it will use (colleges, past co
 No API keys and no paid services: the only model is an open-source 8M-parameter static embedding model that runs on CPU.
 
 - **Live demo:** _see the submission form_ (Render free tier: the first load after idle takes ~40 s to wake up)
-- **Methodology doc:** _see the submission form_
+- **Methodology doc:** https://docs.google.com/document/d/1KtdwHXTBPo0jZU1GiLOWOzQKfVyNMerkm01QqIUkPLw/edit?usp=sharing (same text as [docs/METHODOLOGY.md](docs/METHODOLOGY.md))
 
 ## The flow
 
