@@ -1,0 +1,18 @@
+{
+ "N_SEEDS": 91,
+ "N_STARTUPS": 72,
+ "N_FOUNDERS": 143,
+ "N_CURATED": 69,
+ "N_CURATED_DROPPED": 57,
+ "N_EDU": 8,
+ "N_PAST": 7,
+ "N_NOFOUNDER": 17,
+ "MX_SUMMARY": "all 72 accept mail (Google Workspace 51, Microsoft 365 15, Zoho Mail 1, Secure email gateway 3, Other 2)",
+ "N_SITES_EMAILS": 25,
+ "N_PUBLISHED": 0,
+ "N_PATTERN_PUB": 0,
+ "N_DEFUNCT": 1,
+ "N_ABROAD": 1,
+ "N_PUBLIC": 0,
+ "N_ROLE": 49
+}

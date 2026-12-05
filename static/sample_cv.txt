@@ -1,0 +1,40 @@
+Aarav Mehta
+aarav.sample@example.com | Bengaluru, India | github.com/example
+
+Summary
+Fictional sample CV for trying CommonGround. Final-year Computer Science student who likes building backend systems and data products for consumer fintech.
+
+Education
+2023 – 2027
+B.Tech, Computer Science and Engineering
+IIT Bombay
+CGPA: 8.6/10
+
+Experience
+Software Engineering Intern
+May 2026 – Jul 2026
+Flipkart
+Bengaluru, India
+• Built a Kafka consumer in Go that deduplicates order events, cutting duplicate notifications by 30%.
+• Added Redis caching to a seller-catalogue API, bringing p95 latency down from 420 ms to 140 ms.
+
+Machine Learning Intern
+Dec 2025 – Feb 2026
+Microsoft Research
+Bengaluru, India
+• Fine-tuned a small transformer for Hindi-English code-mixed intent classification using PyTorch and Hugging Face.
+
+Projects
+§ UPI Spend Analyser
+Python, FastAPI, PostgreSQL, React
+• Built a web app that parses UPI SMS alerts into categorised monthly spending with a React dashboard; 300 users from campus.
+§ Voice Notes Summariser
+Python, Whisper, LLMs, RAG
+• Created a pipeline that transcribes Hindi voice notes and answers questions over them with retrieval-augmented generation.
+
+Skills
+Python, Go, Java, SQL, Kafka, Redis, PostgreSQL, Docker, AWS, React, PyTorch, NLP, LLMs
+
+Achievements
+• ICPC Regionalist 2025 (Amritapuri)
+• Winner, Inter-IIT Tech Meet 2025 (fintech problem statement)

@@ -1,0 +1,26 @@
+# Render Blueprint: one free Python web service. No API keys needed.
+services:
+  - type: web
+    name: commonground
+    runtime: python
+    plan: free
+    buildCommand: >-
+      pip install -r requirements.txt &&
+      python -c "from model2vec import StaticModel; StaticModel.from_pretrained('minishlab/potion-base-8M')"
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: HF_HOME
+        value: /opt/render/project/src/.hf_cache
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      # Optional test-send to yourself (leave blank on a public demo)
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: SELF_EMAIL
+        sync: false

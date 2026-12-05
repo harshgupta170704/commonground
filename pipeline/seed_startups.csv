@@ -1,0 +1,92 @@
+name,wiki_title,domain,focus,why
+Razorpay,Razorpay,razorpay.com,payments infrastructure for Indian businesses,Payments infrastructure used by most Indian internet companies; heavy backend and data engineering
+CRED,CRED (company),cred.club,rewarding credit card bill payments,Design-led fintech with a high engineering bar and small teams
+Zerodha,Zerodha,zerodha.com,low-cost broking and the Kite trading platform,Profitable bootstrapped broker; lean tech team that builds its own stack (Kite)
+Jupiter,Jupiter Money,jupiter.money,consumer neobanking,Neobank building consumer banking products on top of partner banks
+Slice,Slice (company),sliceit.com,credit and banking for young Indians,Young fintech (now a small finance bank) with a large engineering team
+Jar,Jar (app),myjar.app,daily digital gold savings,Fast-growing savings app; early-stage culture and data-heavy growth
+Cashfree Payments,Cashfree Payments,cashfree.com,payments and payouts APIs,Payments and payouts APIs; strong backend and reliability work
+Juspay,Juspay,juspay.in,payments orchestration behind UPI apps,Payments orchestration behind UPI apps; known for functional programming (Haskell/PureScript)
+Smallcase,Smallcase,smallcase.com,thematic investing and broker APIs,Investing platform with APIs used by brokers; product and data roles
+INDmoney,INDmoney,indmoney.com,wealth management for Indian investors,Wealth super-app; data and backend heavy
+Zeta,Zeta (company),zeta.tech,modern card processing for banks,Banking tech platform (credit card processing) selling to banks worldwide
+BharatPe,BharatPe,bharatpe.com,merchant payments and lending,Merchant payments and lending for small shops
+Zepto,Zepto (company),zeptonow.com,10-minute quick commerce,Quick commerce at very high growth; logistics and data problems at scale
+ShareChat,ShareChat,sharechat.com,Indian-language social media and short video,Indian-language social media and short video; recommender systems and ML
+Dream11,Dream11,dream11.com,fantasy sports at massive scale,Fantasy sports with huge traffic spikes; strong infra engineering
+Licious,Licious,licious.in,a direct-to-consumer meat and seafood supply chain,D2C meat and seafood brand with its own supply chain tech
+Rapido,Rapido (company),rapido.bike,bike taxis and ride hailing,Bike taxis and ride hailing; marketplace and pricing problems
+Cars24,Cars24,cars24.com,used-car buying and selling,Used-car marketplace with pricing models and ops tech
+Spinny,Spinny,spinny.com,trusted used-car retail,Used-car retailer focused on trust; product and data roles
+Unacademy,Unacademy,unacademy.com,live online learning at scale,Edtech platform with live classes at scale
+Khatabook,Khatabook,khatabook.com,digital bookkeeping for small businesses,Digital ledger for small businesses; mobile-first product
+Ultrahuman,Ultrahuman,ultrahuman.com,health wearables like the Ultrahuman Ring,Wearables (smart ring) mixing hardware firmware and health data; ECE fit
+Skyroot Aerospace,Skyroot Aerospace,skyroot.in,private orbital launch vehicles,Private launch vehicles (Vikram series); avionics and embedded work fits ECE
+Agnikul Cosmos,Agnikul Cosmos,agnikul.in,3D-printed rocket engines and launch vehicles,3D-printed rocket engines; IIT Madras incubated
+Pixxel,Pixxel,pixxel.space,hyperspectral earth-observation satellites,Hyperspectral earth-observation satellites; satellite data and onboard electronics
+Digantara,Digantara,digantara.co.in,space situational awareness,Space situational awareness; sensors and data pipelines
+Bellatrix Aerospace,Bellatrix Aerospace,bellatrix.aero,in-space propulsion,In-space propulsion; IISc incubated
+Log9 Materials,Log9 Materials,log9materials.com,advanced batteries for electric vehicles,Battery tech for EVs; electrochemistry plus battery electronics
+Simple Energy,Simple Energy,simpleenergy.in,electric two-wheelers,Electric two-wheelers built in India; embedded and powertrain electronics
+Ultraviolette,Ultraviolette Automotive,ultraviolette.com,electric performance motorcycles,Electric performance motorcycles; firmware and connected-vehicle software
+boAt,BoAt (company),boat-lifestyle.com,consumer audio and wearables,Consumer electronics brand; product and supply chain
+Postman,"Postman, Inc.",postman.com,the API platform developers use every day,API platform used by most developers worldwide; built in Bengaluru
+BrowserStack,BrowserStack,browserstack.com,cloud testing on real devices and browsers,Bootstrapped-then-funded testing cloud; strong infra engineering
+Hasura,Hasura,hasura.io,instant GraphQL and data APIs,Open-source GraphQL engine; developer tools
+Chargebee,Chargebee,chargebee.com,subscription billing and revenue operations,Subscription billing SaaS from Chennai
+Appsmith,Appsmith,appsmith.com,open-source internal-tool building,Open-source low-code builder for internal tools
+Darwinbox,Darwinbox,darwinbox.com,HR software for large enterprises,HR SaaS from Hyderabad selling across Asia
+MoEngage,MoEngage,moengage.com,customer engagement and analytics,Customer engagement platform; large data pipelines
+CleverTap,CleverTap,clevertap.com,real-time customer engagement and analytics,Customer engagement and analytics; real-time data at scale
+Whatfix,Whatfix,whatfix.com,digital adoption and in-app guidance,Digital adoption platform (in-app guidance) for enterprises
+LambdaTest,LambdaTest,lambdatest.com,cloud-based test automation,Cloud testing platform; developer tools from Noida
+Signzy,Signzy,signzy.com,AI-driven KYC and onboarding for banks,AI-based KYC and onboarding APIs for banks
+Sarvam AI,Sarvam AI,sarvam.ai,Indian-language foundation models,Building Indian-language foundation models; core AI research and infra
+Krutrim,Krutrim,olakrutrim.com,AI models and cloud built for India,AI models and cloud from the Ola group
+Yellow.ai,Yellow.ai,yellow.ai,conversational AI agents for customer service,Conversational AI agents for customer service
+Qure.ai,Qure.ai,qure.ai,deep learning for medical imaging,Deep learning for medical imaging (X-ray and CT)
+Niramai,Niramai,niramai.com,AI-based breast cancer screening,AI plus thermal imaging for breast cancer screening
+Observe.AI,Observe.AI,observe.ai,conversation intelligence for contact centres,Conversation intelligence for contact centres
+Uniphore,Uniphore,uniphore.com,conversational AI for enterprises,Conversational AI and automation for enterprises
+Gupshup,Gupshup,gupshup.io,conversational messaging APIs,Conversational messaging APIs (WhatsApp business messaging)
+Atlan,Atlan (company),atlan.com,active metadata and data catalogs,Active metadata and data catalog; data engineering tooling
+Innovaccer,Innovaccer,innovaccer.com,healthcare data platforms,Healthcare data platform; data and AI
+Porter,Porter (company),porter.in,intra-city logistics,Intra-city logistics marketplace
+Zetwerk,Zetwerk,zetwerk.com,a manufacturing supply-chain marketplace,Manufacturing marketplace; supply chain and procurement tech
+Moglix,Moglix,moglix.com,B2B industrial commerce,B2B industrial commerce
+OfBusiness,OfBusiness,ofbusiness.com,raw-material commerce and financing for SMEs,Raw material commerce and financing for SMEs
+Udaan,Udaan (company),udaan.com,B2B e-commerce for small retailers,B2B e-commerce for small retailers
+Shiprocket,Shiprocket,shiprocket.in,shipping and logistics software for D2C sellers,Shipping and logistics software for D2C sellers
+Practo,Practo,practo.com,doctor discovery and practice software,Doctor discovery and practice software
+Pristyn Care,Pristyn Care,pristyncare.com,end-to-end surgical care,Surgery care platform with ops-heavy tech
+Cult.fit,Cult.fit,cult.fit,"fitness, combining gyms and digital workouts",Fitness platform mixing gyms and digital
+HealthifyMe,HealthifyMe,healthifyme.com,nutrition coaching with AI,Nutrition and fitness app with an AI coach
+PharmEasy,PharmEasy,pharmeasy.in,online pharmacy and diagnostics,Online pharmacy and diagnostics
+Dunzo,Dunzo,dunzo.com,hyperlocal delivery,Hyperlocal delivery pioneer from Bengaluru
+Vedantu,Vedantu,vedantu.com,live online tutoring,Live online tutoring
+Mamaearth,Honasa Consumer,mamaearth.in,direct-to-consumer personal care,D2C personal care brand
+upGrad,UpGrad,upgrad.com,online higher education,Online higher education and upskilling
+Eruditus,Eruditus (company),eruditus.com,executive education with top universities,Executive education with top universities
+InMobi,InMobi,inmobi.com,mobile advertising,Mobile advertising platform; ad-tech ML at scale
+Glance,Glance (company),glance.com,lock-screen content and AI-led discovery,Lock-screen content platform (InMobi group); AI and recsys
+Bluestone,BlueStone,bluestone.com,online jewellery retail,Online jewellery retailer
+Infra.Market,Infra.Market,infra.market,construction materials supply,Construction materials marketplace
+Mswipe,Mswipe,mswipe.com,merchant card payments,Merchant payments (card machines)
+Euler Motors,Euler Motors,eulermotors.com,electric cargo three-wheelers,Electric commercial three-wheelers (cargo); EV electronics
+River,River (company),rideriver.com,electric scooters designed for India,Electric scooters designed for India
+Exponent Energy,Exponent Energy,exponent.energy,rapid-charging EV batteries,Rapid-charging EV batteries and chargers; power electronics
+Dhruva Space,Dhruva Space,dhruvaspace.com,satellite platforms and ground stations,Satellite platforms and ground stations from Hyderabad
+Tonbo Imaging,Tonbo Imaging,tonboimaging.com,thermal imaging and vision systems,Thermal imaging and vision systems; electronics and CV
+Mindgrove Technologies,Mindgrove Technologies,mindgrovetech.in,Indian-designed RISC-V microcontroller chips,India's own microcontroller chips (RISC-V SoC); VLSI fit
+Composio,,composio.dev,tool integrations for AI agents,Tool integrations for AI agents; developer platform
+Smallest AI,,smallest.ai,fast speech and voice AI models,Small fast speech and voice AI models
+Rocketlane,Rocketlane,rocketlane.com,customer onboarding software,Customer onboarding and professional services SaaS
+Zluri,Zluri,zluri.com,SaaS management,SaaS management platform
+Hevo Data,Hevo Data,hevodata.com,no-code data pipelines,No-code data pipelines; data engineering fit
+SigNoz,SigNoz,signoz.io,open-source observability,Open-source observability (OpenTelemetry)
+ToolJet,ToolJet,tooljet.com,open-source low-code apps,Open-source low-code platform
+Plane,,plane.so,open-source project management,Open-source project management tool
+Setu,Setu (company),setu.co,financial APIs for account aggregation and payments,Financial APIs (account aggregator and payments)
+Neysa,,neysa.ai,GPU cloud for AI workloads,GPU cloud and AI infrastructure
+Gnani.ai,Gnani.ai,gnani.ai,voice AI for Indian languages,Voice AI for Indian languages
+CynLr,,cynlr.com,vision-based robotics for manufacturing,Vision-based robotics for manufacturing

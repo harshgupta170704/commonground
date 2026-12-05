@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.hf_cache/
+.pytest_cache/
+pipeline/cache/

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CommonGround · cold emails to Indian startup founders</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='12' cy='16' r='9' fill='%230f766e' opacity='.85'/><circle cx='20' cy='16' r='9' fill='%23f59e0b' opacity='.85'/></svg>">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#/profile">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="16" r="9" fill="#0f766e" opacity=".9"/><circle cx="20" cy="16" r="9" fill="#f59e0b" opacity=".85"/></svg>
+      <span>CommonGround</span>
+    </a>
+    <nav>
+      <a href="#/profile" data-route="profile"><span class="step">1</span>Your background</a>
+      <a href="#/people" data-route="people"><span class="step">2</span>Find people</a>
+      <a href="#/emails" data-route="emails"><span class="step">3</span>Review &amp; send <b class="pill" id="nav-drafts"></b></a>
+      <a href="#/tracker" data-route="tracker"><span class="step">4</span>Track outreach <b class="pill" id="nav-sent"></b></a>
+      <div class="nav-sep"></div>
+      <a href="#/data" data-route="data"><span class="step">◎</span>The database</a>
+    </nav>
+    <div class="side-foot">
+      <div id="db-stats" class="muted small"></div>
+      <div class="testmode"><span class="dot"></span>Test mode: emails only go to you</div>
+    </div>
+  </aside>
+  <main id="app" tabindex="-1"></main>
+  <div id="drawer" class="drawer" aria-hidden="true"><div class="drawer-inner" id="drawer-body"></div></div>
+  <div id="scrim" class="scrim"></div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

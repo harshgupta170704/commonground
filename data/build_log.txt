@@ -1,0 +1,156 @@
+OK Razorpay: 2 founder(s) | ? | Fintech, Data & Analytics
+OK CRED: 1 founder(s) | Bengaluru | Fintech
+OK Zerodha: 2 founder(s) | Bengaluru | Fintech
+REJECT wiki page for Jupiter: Jupiter Pictures (search hit without a website to confirm it)
+OK Jupiter: 1 founder(s) | ? | Fintech
+OK Slice: 1 founder(s) | ? | Fintech
+REJECT wiki page for Jar: JAR Pictures (website jarpictures.com != myjar.app)
+OK Jar: 2 founder(s) | ? | 
+DROP curated founder not found on any cited page: Akash Sinha (Cashfree Payments)
+DROP curated founder not found on any cited page: Reeju Datta (Cashfree Payments)
+SKIP no founders found: Cashfree Payments (wiki=no)
+OK Juspay: 2 founder(s) | ? | Fintech
+DROP curated founder not found on any cited page: Anugrah Shrivastava (Smallcase)
+DROP curated founder not found on any cited page: Rohan Gupta (Smallcase)
+OK Smallcase: 1 founder(s) | ? | Fintech, Developer tools
+OK INDmoney: 1 founder(s) | ? | Fintech
+OK Zeta: 2 founder(s) | ? | Fintech
+OK BharatPe: 3 founder(s) | Delhi NCR | Fintech, E-commerce
+DROP curated founder not found on any cited page: Kaivalya Vohra (Zepto)
+OK Zepto: 2 founder(s) | Bengaluru | E-commerce, Logistics
+DROP curated founder not found on any cited page: Farid Ahsan (ShareChat)
+OK ShareChat: 2 founder(s) | Bengaluru | Consumer & Social
+OK Dream11: 2 founder(s) | Mumbai | Consumer & Social
+DROP curated founder not found on any cited page: Abhay Hanjura (Licious)
+DROP curated founder not found on any cited page: Vivek Gupta (Licious)
+SKIP no founders found: Licious (wiki=no)
+OK Rapido: 3 founder(s) | Bengaluru | Mobility & EV, Logistics, E-commerce
+OK Cars24: 4 founder(s) | Delhi NCR | Mobility & EV, Fintech, E-commerce
+DROP curated founder not found on any cited page: Niraj Singh (Spinny)
+SKIP no founders found: Spinny (wiki=no)
+OK Unacademy: 3 founder(s) | Bengaluru | Edtech
+DROP curated founder not found on any cited page: Ravish Naresh (Khatabook)
+DROP curated founder not found on any cited page: Vaibhav Kalpe (Khatabook)
+DROP curated founder not found on any cited page: Dhanesh Kumar (Khatabook)
+DROP curated founder not found on any cited page: Jaideep Poonia (Khatabook)
+DROP curated founder not found on any cited page: Ashish Sonone (Khatabook)
+SKIP no founders found: Khatabook (wiki=no)
+OK Ultrahuman: 2 founder(s) | Bengaluru | Hardware & Deeptech, Logistics, Healthtech
+OK Skyroot Aerospace: 2 founder(s) | Hyderabad | Space
+DROP curated founder not found on any cited page: Moin SPM (Agnikul Cosmos)
+OK Agnikul Cosmos: 1 founder(s) | Chennai | Space
+OK Pixxel: 2 founder(s) | Bengaluru | Space, Hardware & Deeptech, Data & Analytics, Climate & Energy
+DROP curated founder not found on any cited page: Rahul Rawat (Digantara)
+DROP curated founder not found on any cited page: Tanveer Ahmed (Digantara)
+OK Digantara: 1 founder(s) | ? | Space, Hardware & Deeptech
+DROP curated founder not found on any cited page: Rohan M Ganapathy (Bellatrix Aerospace)
+OK Bellatrix Aerospace: 1 founder(s) | Bengaluru | Space, B2B Commerce & Manufacturing
+DROP curated founder not found on any cited page: Akshay Singhal (Log9 Materials)
+DROP curated founder not found on any cited page: Kartik Hajela (Log9 Materials)
+SKIP no founders found: Log9 Materials (wiki=no)
+OK Simple Energy: 1 founder(s) | Bengaluru | Mobility & EV, Hardware & Deeptech, Climate & Energy, B2B SaaS
+OK Ultraviolette: 2 founder(s) | Bengaluru | Mobility & EV
+DROP curated founder not found on any cited page: Aman Gupta (boAt)
+DROP curated founder not found on any cited page: Sameer Mehta (boAt)
+SKIP no founders found: boAt (wiki=no)
+OK Postman: 3 founder(s) | Bengaluru | Developer tools
+OK BrowserStack: 2 founder(s) | Mumbai | Developer tools, B2B SaaS
+OK Hasura: 2 founder(s) | ? | Developer tools
+OK Chargebee: 4 founder(s) | ? | B2B SaaS
+DROP curated founder not found on any cited page: Abhishek Nayak (Appsmith)
+DROP curated founder not found on any cited page: Arpit Mohan (Appsmith)
+DROP curated founder not found on any cited page: Nikhil Nandagopal (Appsmith)
+SKIP no founders found: Appsmith (wiki=no)
+DROP curated founder not found on any cited page: Chaitanya Peddi (Darwinbox)
+DROP curated founder not found on any cited page: Jayant Paleti (Darwinbox)
+DROP curated founder not found on any cited page: Rohit Chennamaneni (Darwinbox)
+SKIP no founders found: Darwinbox (wiki=no)
+OK MoEngage: 2 founder(s) | ? | Data & Analytics, B2B SaaS
+SKIP headquartered outside India with no India base in the summary: CleverTap (San Francisco, California, United States)
+OK Whatfix: 2 founder(s) | Bengaluru | Consumer & Social, B2B SaaS
+OK LambdaTest: 2 founder(s) | ? | Developer tools, B2B SaaS
+OK Signzy: 3 founder(s) | ? | Developer tools, AI
+OK Sarvam AI: 2 founder(s) | Bengaluru | AI
+DROP curated founder not found on any cited page: Bhavish Aggarwal (Krutrim)
+SKIP no founders found: Krutrim (wiki=no)
+OK Yellow.ai: 3 founder(s) | ? | AI
+DROP curated founder not found on any cited page: Pooja Rao (Qure.ai)
+OK Qure.ai: 1 founder(s) | ? | Healthtech, Edtech, AI
+DROP curated founder not found on any cited page: Nidhi Mathur (Niramai)
+OK Niramai: 1 founder(s) | ? | AI
+DROP curated founder not found on any cited page: Akash Singh (Observe.AI)
+DROP curated founder not found on any cited page: Sharath Keshava Narayana (Observe.AI)
+OK Observe.AI: 1 founder(s) | ? | 
+OK Uniphore: 2 founder(s) | ? | AI
+OK Gupshup: 1 founder(s) | ? | AI, Developer tools
+OK Atlan: 2 founder(s) | ? | Data & Analytics
+OK Innovaccer: 3 founder(s) | ? | Healthtech, AI, Data & Analytics
+OK Porter: 3 founder(s) | Bengaluru | Logistics, E-commerce
+DROP curated founder not found on any cited page: Srinath Ramakrishnan (Zetwerk)
+DROP curated founder not found on any cited page: Rahul Sharma (Zetwerk)
+OK Zetwerk: 2 founder(s) | ? | B2B Commerce & Manufacturing, Logistics, E-commerce
+OK Moglix: 1 founder(s) | ? | B2B Commerce & Manufacturing, E-commerce
+DROP curated founder not found on any cited page: Asish Mohapatra (OfBusiness)
+OK OfBusiness: 1 founder(s) | ? | B2B Commerce & Manufacturing
+REJECT wiki page for Udaan: Udaan (2014 TV series) (search hit without a website to confirm it)
+OK Udaan: 3 founder(s) | ? | E-commerce, B2B Commerce & Manufacturing
+OK Shiprocket: 3 founder(s) | ? | Logistics, E-commerce
+DROP curated founder not found on any cited page: Abhinav Lal (Practo)
+OK Practo: 1 founder(s) | ? | Healthtech
+OK Pristyn Care: 3 founder(s) | Delhi NCR | Healthtech
+OK Cult.fit: 3 founder(s) | Bengaluru | Healthtech
+OK HealthifyMe: 3 founder(s) | Bengaluru | Healthtech, Hardware & Deeptech, AI
+OK PharmEasy: 3 founder(s) | Mumbai | Healthtech, E-commerce
+SKIP defunct (Wikipedia describes it in the past tense): Dunzo
+OK Vedantu: 4 founder(s) | Bengaluru | Edtech
+OK Mamaearth: 2 founder(s) | ? | E-commerce
+DROP curated founder not found on any cited page: Ronnie Screwvala (upGrad)
+DROP curated founder not found on any cited page: Mayank Kumar (upGrad)
+DROP curated founder not found on any cited page: Phalgun Kompalli (upGrad)
+SKIP no founders found: upGrad (wiki=no)
+OK Eruditus: 2 founder(s) | ? | Edtech
+OK InMobi: 4 founder(s) | Bengaluru | Consumer & Social
+OK Glance: 4 founder(s) | Bengaluru | AI, Consumer & Social
+REJECT wiki page for Bluestone: Bluestone State Park (website wvstateparks.com != bluestone.com)
+OK Bluestone: 1 founder(s) | ? | 
+OK Infra.Market: 2 founder(s) | ? | E-commerce, B2B Commerce & Manufacturing
+OK Mswipe: 1 founder(s) | ? | Fintech
+OK Euler Motors: 1 founder(s) | Delhi NCR | Mobility & EV, Hardware & Deeptech
+REJECT wiki page for River: Gila River Indian Community (website gilariver.org != rideriver.com)
+DROP curated founder not found on any cited page: Aravind Mani (River)
+DROP curated founder not found on any cited page: Vipin George (River)
+SKIP no founders found: River (wiki=no)
+DROP curated founder not found on any cited page: Sanjay Byalal (Exponent Energy)
+OK Exponent Energy: 1 founder(s) | ? | Hardware & Deeptech, Mobility & EV, Climate & Energy
+OK Dhruva Space: 1 founder(s) | Hyderabad | Space
+DROP curated founder not found on any cited page: Arvind Lakshmikumar (Tonbo Imaging)
+SKIP no founders found: Tonbo Imaging (wiki=no)
+OK Mindgrove Technologies: 2 founder(s) | ? | Hardware & Deeptech
+DROP curated founder not found on any cited page: Soham Ganatra (Composio)
+DROP curated founder not found on any cited page: Karan Vaidya (Composio)
+SKIP no founders found: Composio (wiki=no)
+DROP curated founder not found on any cited page: Akshat Mandloi (Smallest AI)
+OK Smallest AI: 1 founder(s) | ? | AI
+DROP curated founder not found on any cited page: Srikrishnan Ganesan (Rocketlane)
+SKIP no founders found: Rocketlane (wiki=no)
+DROP curated founder not found on any cited page: Ritish Reddy (Zluri)
+DROP curated founder not found on any cited page: Sethu Meenakshisundaram (Zluri)
+DROP curated founder not found on any cited page: Chaithanya Yambari (Zluri)
+SKIP no founders found: Zluri (wiki=no)
+DROP curated founder not found on any cited page: Sourabh Agarwal (Hevo Data)
+OK Hevo Data: 1 founder(s) | ? | Data & Analytics
+OK SigNoz: 2 founder(s) | ? | Developer tools
+DROP curated founder not found on any cited page: Navaneeth Padanna Kalathil (ToolJet)
+SKIP no founders found: ToolJet (wiki=no)
+DROP curated founder not found on any cited page: Vihar Kurama (Plane)
+DROP curated founder not found on any cited page: Vamsi Kurama (Plane)
+SKIP no founders found: Plane (wiki=no)
+REJECT wiki page for Setu: Nivedita Setu (search hit without a website to confirm it)
+DROP curated founder not found on any cited page: Sahil Kini (Setu)
+OK Setu: 1 founder(s) | ? | Fintech, Developer tools
+OK Neysa: 2 founder(s) | ? | AI
+OK Gnani.ai: 2 founder(s) | ? | AI
+DROP curated founder not found on any cited page: Nikhil Ramaswamy (CynLr)
+OK CynLr: 1 founder(s) | ? | B2B Commerce & Manufacturing
+
+72 startups, 143 founders -> C:\Users\harsh\OneDrive\Desktop\commonground\data\commonground.db
